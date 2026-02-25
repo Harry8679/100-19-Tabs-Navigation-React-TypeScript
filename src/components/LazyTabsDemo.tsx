@@ -5,7 +5,7 @@ const HeavyContent = ({ title }: { title: string }) => {
   const [loadTime] = useState(() => new Date().toLocaleTimeString());
 
   return (
-    <div className="p-6 bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-900/20 dark:to-pink-900/20 rounded-lg">
+    <div className="p-6 bg-linear-to-br from-purple-50 to-pink-50 dark:from-purple-900/20 dark:to-pink-900/20 rounded-lg">
       <h4 className="text-lg font-bold text-gray-800 dark:text-white mb-3">
         {title}
       </h4>
