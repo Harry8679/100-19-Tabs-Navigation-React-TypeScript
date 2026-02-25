@@ -1,15 +1,14 @@
-import { Children } from 'react';
-import { TabPanel } from './TabPanel';
-import type { TabPanelsProps } from '../../types';
+import { Children, cloneElement, isValidElement } from 'react';
+import type { TabPanelsProps, TabPanelProps } from '../../types';
 
 export const TabPanels = ({ children, className = '' }: TabPanelsProps) => {
   return (
     <div className={className}>
       {Children.map(children, (child, index) => {
-        if (!child) return null;
+        if (!isValidElement<TabPanelProps>(child)) return null;
         
         // Clone the child and inject the index prop
-        return <TabPanel {...(child as any).props} index={index} />;
+        return cloneElement(child, { index } as Partial<TabPanelProps & { index: number }>);
       })}
     </div>
   );
