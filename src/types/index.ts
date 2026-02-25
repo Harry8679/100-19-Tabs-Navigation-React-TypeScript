@@ -33,10 +33,16 @@ export interface TabPanelsProps {
   className?: string;
 }
 
+// export interface TabPanelProps {
+//   children: React.ReactNode;
+//   lazy?: boolean;
+//   className?: string;
+// }
 export interface TabPanelProps {
   children: React.ReactNode;
   lazy?: boolean;
   className?: string;
+  index?: number; // Ajouter cette ligne - rendre index optionnel
 }
 
 export interface TabsContextValue {
