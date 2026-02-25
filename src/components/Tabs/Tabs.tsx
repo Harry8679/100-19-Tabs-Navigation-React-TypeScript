@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useCallback } from 'react';
 import { TabsContext } from './TabsContext';
 import type { TabsProps } from '../../types';
 
@@ -15,12 +15,12 @@ export const Tabs = ({
   const isControlled = index !== undefined;
   const activeIndex = isControlled ? index : selectedIndex;
 
-  const handleChange = (newIndex: number) => {
+  const handleChange = useCallback((newIndex: number) => {
     if (!isControlled) {
       setSelectedIndex(newIndex);
     }
     onChange?.(newIndex);
-  };
+  }, [isControlled, onChange]);
 
   const contextValue = useMemo(
     () => ({
@@ -30,7 +30,7 @@ export const Tabs = ({
       variant,
       isControlled,
     }),
-    [activeIndex, orientation, variant, isControlled]
+    [activeIndex, handleChange, orientation, variant, isControlled]
   );
 
   return (
