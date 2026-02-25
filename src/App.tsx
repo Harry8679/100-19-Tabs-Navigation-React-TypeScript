@@ -1,12 +1,7 @@
-import './App.css'
+import { TabsDemo } from './components/TabsDemo';
 
 function App() {
-
-  return (
-    <h1 className="text-3xl font-bold underline">
-      Hello world!
-    </h1>
-  )
+  return <TabsDemo />;
 }
 
-export default App
+export default App;
