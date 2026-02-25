@@ -1,7 +1,6 @@
-import { Children } from 'react';
+import { Children, cloneElement, isValidElement } from 'react';
 import { useTabsContext } from './TabsContext';
-import { Tab } from './Tab';
-import type { TabListProps } from '../../types';
+import type { TabListProps, TabProps } from '../../types';
 
 export const TabList = ({ children, className = '' }: TabListProps) => {
   const { orientation, variant } = useTabsContext();
@@ -27,10 +26,10 @@ export const TabList = ({ children, className = '' }: TabListProps) => {
       className={`${getContainerClasses()} ${className}`}
     >
       {Children.map(children, (child, index) => {
-        if (!child) return null;
+        if (!isValidElement<TabProps>(child)) return null;
         
         // Clone the child and inject the index prop
-        return <Tab {...(child as any).props} index={index} />;
+        return cloneElement(child, { index } as Partial<TabProps & { index: number }>);
       })}
     </div>
   );
