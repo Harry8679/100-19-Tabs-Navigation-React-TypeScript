@@ -18,6 +18,7 @@ export const TabPanel = ({
 
   useEffect(() => {
     if (isSelected && !hasBeenSelected) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setHasBeenSelected(true);
     }
   }, [isSelected, hasBeenSelected]);
