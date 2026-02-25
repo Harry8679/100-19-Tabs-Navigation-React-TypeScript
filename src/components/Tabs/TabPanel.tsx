@@ -2,16 +2,12 @@ import { useState, useEffect } from 'react';
 import { useTabsContext } from './TabsContext';
 import type { TabPanelProps } from '../../types';
 
-interface TabPanelInternalProps extends TabPanelProps {
-  index: number;
-}
-
 export const TabPanel = ({
   children,
   lazy = false,
   className = '',
-  index,
-}: TabPanelInternalProps) => {
+  index = 0, // Valeur par défaut
+}: TabPanelProps) => {
   const { selectedIndex } = useTabsContext();
   const isSelected = selectedIndex === index;
   const [hasBeenSelected, setHasBeenSelected] = useState(!lazy || isSelected);

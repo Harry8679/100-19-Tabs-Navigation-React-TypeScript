@@ -2,10 +2,6 @@ import { useRef, useEffect } from 'react';
 import { useTabsContext } from './TabsContext';
 import type { TabProps } from '../../types';
 
-interface TabInternalProps extends TabProps {
-  index: number;
-}
-
 export const Tab = ({
   children,
   disabled = false,
@@ -14,8 +10,9 @@ export const Tab = ({
   closable = false,
   onClose,
   className = '',
-  index,
-}: TabInternalProps) => {
+  index = 0,
+}: TabProps) => {
+  // ... reste du code identique
   const { selectedIndex, setSelectedIndex, variant, orientation } = useTabsContext();
   const isSelected = selectedIndex === index;
   const tabRef = useRef<HTMLButtonElement>(null);

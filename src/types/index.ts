@@ -26,6 +26,7 @@ export interface TabProps {
   closable?: boolean;
   onClose?: () => void;
   className?: string;
+  index?: number; // IMPORTANT : optionnel
 }
 
 export interface TabPanelsProps {
@@ -33,16 +34,11 @@ export interface TabPanelsProps {
   className?: string;
 }
 
-// export interface TabPanelProps {
-//   children: React.ReactNode;
-//   lazy?: boolean;
-//   className?: string;
-// }
 export interface TabPanelProps {
   children: React.ReactNode;
   lazy?: boolean;
   className?: string;
-  index?: number; // Ajouter cette ligne - rendre index optionnel
+  index?: number; // IMPORTANT : optionnel
 }
 
 export interface TabsContextValue {

@@ -4,17 +4,11 @@ import { Tab } from './Tab';
 import { TabPanels } from './TabPanels';
 import { TabPanel } from './TabPanel';
 
-// Créer un objet composite
-const TabsComponent = TabsRoot as typeof TabsRoot & {
-  List: typeof TabList;
-  Tab: typeof Tab;
-  Panels: typeof TabPanels;
-  Panel: typeof TabPanel;
-};
+export const Tabs = Object.assign(TabsRoot, {
+  List: TabList,
+  Tab: Tab,
+  Panels: TabPanels,
+  Panel: TabPanel,
+});
 
-TabsComponent.List = TabList;
-TabsComponent.Tab = Tab;
-TabsComponent.Panels = TabPanels;
-TabsComponent.Panel = TabPanel;
-
-export const Tabs = TabsComponent;
+export type { TabsProps } from '../../types';
