@@ -31,7 +31,7 @@ export const URLTabsDemo = () => {
 
         <Tabs.Panels className="mt-6">
           <Tabs.Panel>
-            <div className="p-6 bg-gradient-to-br from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20 rounded-lg">
+            <div className="p-6 bg-linear-to-br from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20 rounded-lg">
               <h4 className="text-2xl font-bold text-gray-800 dark:text-white mb-3">
                 🏠 Accueil
               </h4>
@@ -42,7 +42,7 @@ export const URLTabsDemo = () => {
           </Tabs.Panel>
 
           <Tabs.Panel>
-            <div className="p-6 bg-gradient-to-br from-green-50 to-teal-50 dark:from-green-900/20 dark:to-teal-900/20 rounded-lg">
+            <div className="p-6 bg-linear-to-br from-green-50 to-teal-50 dark:from-green-900/20 dark:to-teal-900/20 rounded-lg">
               <h4 className="text-2xl font-bold text-gray-800 dark:text-white mb-3">
                 📦 Produits
               </h4>
@@ -53,7 +53,7 @@ export const URLTabsDemo = () => {
           </Tabs.Panel>
 
           <Tabs.Panel>
-            <div className="p-6 bg-gradient-to-br from-yellow-50 to-orange-50 dark:from-yellow-900/20 dark:to-orange-900/20 rounded-lg">
+            <div className="p-6 bg-linear-to-br from-yellow-50 to-orange-50 dark:from-yellow-900/20 dark:to-orange-900/20 rounded-lg">
               <h4 className="text-2xl font-bold text-gray-800 dark:text-white mb-3">
                 ℹ️ À propos
               </h4>
@@ -64,7 +64,7 @@ export const URLTabsDemo = () => {
           </Tabs.Panel>
 
           <Tabs.Panel>
-            <div className="p-6 bg-gradient-to-br from-pink-50 to-purple-50 dark:from-pink-900/20 dark:to-purple-900/20 rounded-lg">
+            <div className="p-6 bg-linear-to-br from-pink-50 to-purple-50 dark:from-pink-900/20 dark:to-purple-900/20 rounded-lg">
               <h4 className="text-2xl font-bold text-gray-800 dark:text-white mb-3">
                 📧 Contact
               </h4>
